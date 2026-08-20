@@ -1,0 +1,8 @@
+{
+  "name": "Remix TR Groups of Companies",
+  "description": "Official corporate digital headquarters of TR Groups of Companies and flagship consumer platform Eatohub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
